@@ -1,16 +1,15 @@
-## Hi there 👋
+# I'm Rahul 👋
 
-<!--
-**rahultalksocial/rahultalksocial** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Digital marketer building AI tools and content systems that bring customers.**
 
-Here are some ideas to get you started:
+I share social media marketing as [@rahultalksocial](https://www.instagram.com/rahultalksocial/) — marketing that brings customers, not just views, for small and local business owners.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently
+
+- Building AI marketing tools, dashboards and automation for content and social media
+- Creating short-form content systems — hooks, scripts and edits
+- Learning in public: levelling up as an AI marketer, one project at a time
+
+## Connect
+
+- Instagram: [@rahultalksocial](https://www.instagram.com/rahultalksocial/)
